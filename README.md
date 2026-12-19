@@ -30,6 +30,7 @@
   <img src="https://img.shields.io/badge/C%23%20%2F%20.NET-111827?style=for-the-badge&logo=dotnet&logoColor=512BD4" alt="C# and .NET" />
   <img src="https://img.shields.io/badge/C%2B%2B-111827?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
   <img src="https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=F7DF1E" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
 </p>
 
 **Donanım, tasarım ve üretim**
